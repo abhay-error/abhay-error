@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhay-varun-s-05a06438"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/abhayvaruns/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://orcid.org/0009-0003-1299-724X"><img src="https://img.shields.io/badge/ORCID-0009--0003--1299--724X-A6CE39?logo=orcid&logoColor=white" alt="ORCID"></a>
   <a href="https://github.com/abhay-error?tab=followers"><img src="https://img.shields.io/github/followers/abhay-error?style=social" alt="Followers"></a>
 </p>
@@ -36,16 +36,43 @@ All of them are indexed in [**publications**](https://github.com/abhay-error/pub
 
 ## 🛠️ Tech I work with
 
+**Languages & core**
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?logo=html5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+
+**Machine learning & data**
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-006600)
+![statsmodels](https://img.shields.io/badge/statsmodels-4c78a8)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
+![Optuna](https://img.shields.io/badge/Optuna-2C65B0)
+
+**Deep learning, vision & speech**
+![YOLOv11](https://img.shields.io/badge/YOLOv11-00FFFF?logoColor=black)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
+![Whisper](https://img.shields.io/badge/Whisper-412991?logo=openai&logoColor=white)
+![Transformers](https://img.shields.io/badge/ViT%20%C2%B7%20Swin%20%C2%B7%20BEiT%20%C2%B7%20DeiT-555)
+![CNNs](https://img.shields.io/badge/ResNet%20%C2%B7%20EfficientNet-555)
+
+**LLMs, RAG & agents**
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6366f1)
+![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
+![Agents](https://img.shields.io/badge/Multi--agent%20systems-16a34a)
+
+**Apps, APIs & visualisation**
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c)
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-web%20scraping-orange)
+![Label Studio](https://img.shields.io/badge/Label%20Studio-annotation-FF7557)
 
-**Areas:** computer vision (YOLO, segmentation) · speech and low-resource-language NLP · RAG and LLM agents · time-series forecasting
+**Areas:** computer vision (segmentation, few-shot learning) · speech and low-resource-language NLP · RAG and LLM agents · time-series forecasting · feature engineering (CIELAB, LBP, GLCM, Gabor) · metaheuristic feature selection · dataset creation and annotation
 
 ## 🤝 Let's collaborate
 
