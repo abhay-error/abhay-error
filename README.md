@@ -24,7 +24,7 @@
 | 📈 [**sales_forecast**](https://github.com/abhay-error/sales_forecast) | ARIMA sales forecasting with stationarity tests, AIC search and a dashboard. | statsmodels · Streamlit |
 | 🌦️ [**Weather-Predictor**](https://github.com/abhay-error/Weather-Predictor) | Linear regression from scratch with gradient descent, NumPy only. | NumPy · Matplotlib |
 | 🎓 [**ERAGA**](https://github.com/abhay-error/ERAGA-Educational-RAG-Assistant) | RAG assistant that answers from your own documents with source attribution. | ChromaDB · Streamlit |
-| 🌐 [**Kannada Multimodal Hate Speech**](https://github.com/abhay-error/Multimodal-Hate-Speech-Detection-for-Kannada-Content-Moderation) | XLS-R + Whisper + MuRIL fused with bidirectional cross-modal attention. | PyTorch-style speech/text fusion |
+| 🌐 [**Kannada Multimodal Hate Speech**](https://github.com/abhay-error/Multimodal-Hate-Speech-Detection-for-Kannada-Content-Moderation) | XLS-R + Whisper + MuRIL fused with bidirectional cross-modal attention. | Speech · Transformers |
 
 ## 📄 Publications
 
