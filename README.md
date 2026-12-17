@@ -1,0 +1,52 @@
+<h1 align="center">Hi, I'm Abhay Varun S 👋</h1>
+
+<p align="center">
+  <b>AI/ML engineer · Published researcher · Building open-source AI tools</b><br>
+  Computer vision · Speech &amp; low-resource NLP · RAG &amp; LLM agents
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abhay-varun-s-05a06438"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0009-0003-1299-724X"><img src="https://img.shields.io/badge/ORCID-0009--0003--1299--724X-A6CE39?logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://github.com/abhay-error?tab=followers"><img src="https://img.shields.io/github/followers/abhay-error?style=social" alt="Followers"></a>
+</p>
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| ✂️ [**hookcut**](https://github.com/abhay-error/hookcut) | Turns long videos into Shorts/Reels/TikToks, 100% local with open models. Free, private, no subscription. | Python · Qwen · Gemma · Llama |
+| 🧠 [**LogicBuilder**](https://github.com/abhay-error/LogicBuilder) | Learn to think like a programmer: step-by-step code visualiser, DSA practice in 7 languages, AI tutor. Offline-first, zero dependencies. | Python |
+| 🗣️ [**KAHS**](https://github.com/abhay-error/KAHS-Kannada-Audio-Hate-Speech) | Kannada audio hate-speech dataset with extraction pipeline and ML + transformer benchmarks. | Python · Transformers |
+| 🏥 [**Hospital-AI-Agent**](https://github.com/abhay-error/Hospital-AI-Agent) | Multi-agent app: hospital search, doctor matching, booking, lead scoring, LLM assistant. | Streamlit · OpenRouter |
+| 📈 [**sales_forecast**](https://github.com/abhay-error/sales_forecast) | ARIMA sales forecasting with stationarity tests, AIC search and a dashboard. | statsmodels · Streamlit |
+| 🌦️ [**Weather-Predictor**](https://github.com/abhay-error/Weather-Predictor) | Linear regression from scratch with gradient descent, NumPy only. | NumPy · Matplotlib |
+| 🎓 [**ERAGA**](https://github.com/abhay-error/ERAGA-Educational-RAG-Assistant) | RAG assistant that answers from your own documents with source attribution. | ChromaDB · Streamlit |
+| 🌐 [**Kannada Multimodal Hate Speech**](https://github.com/abhay-error/Multimodal-Hate-Speech-Detection-for-Kannada-Content-Moderation) | XLS-R + Whisper + MuRIL fused with bidirectional cross-modal attention. | PyTorch-style speech/text fusion |
+
+## 📄 Publications
+
+- **CoffeeBeanSeg**: polygon-annotated instance segmentation and quality grading dataset with YOLOv11 benchmarking, *ICCIDS 2026 (IEEE)* · [paper](https://ieeexplore.ieee.org/document/11407544/authors#authors)
+- **Chromato-Textural Profiling for Unroasted Robusta Coffee Bean Grading** (Chaos Game Optimization + XGBoost), *ComSIA 2026 (Springer)* · [paper](https://doi.org/10.1007/978-3-032-30960-0_6)
+- **Low-Shot and Few-Shot Learning for Automated Coffee Bean Grading**: CNNs vs Transformers, *ComSIA 2026 (Springer)* · [paper](https://doi.org/10.1007/978-3-032-31170-2_32)
+
+All of them are indexed in [**publications**](https://github.com/abhay-error/publications).
+
+## 🛠️ Tech I work with
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)
+
+**Areas:** computer vision (YOLO, segmentation) · speech and low-resource-language NLP · RAG and LLM agents · time-series forecasting
+
+## 🤝 Let's collaborate
+
+I'm open to research collaborations and open-source contributions. If one of my projects helped you, a ⭐ on the repo goes a long way, and issues and PRs are welcome.
