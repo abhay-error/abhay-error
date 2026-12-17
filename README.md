@@ -14,7 +14,7 @@ M.Sc., University of Liverpool. B.E. in AI & ML, University of Mysore. I build t
 
 **[Kannada multimodal hate speech](https://github.com/abhay-error/Multimodal-Hate-Speech-Detection-for-Kannada-Content-Moderation)** fuses XLS-R audio features with Whisper transcripts read by MuRIL, using bidirectional cross-modal attention.
 
-**[Automatic_Cofee_Grade_analyzer](https://github.com/abhay-error/Automatic_Cofee_Grade_analyzer)** grades a photo of a green coffee bean from A to D. It segments the bean, measures colour, texture and shape, and classifies with XGBoost: 88.7% on a held-out test set. The README also explains a lighting shortcut in the dataset that I had to remove.
+**[Automatic_Cofee_Grade_analyzer](https://github.com/abhay-error/Automatic_Cofee_Grade_analyzer)** is a local website that grades green coffee beans A to D from a photo, one bean or a whole tray. It uses a fine-tuned BEiT transformer that scores 98.5% on 582 held-out beans. I compared five open-weight transformers first, and the README covers a lighting shortcut in the dataset that I had to remove. It runs with one command or on a free Hugging Face Space.
 
 **[sales_forecast](https://github.com/abhay-error/sales_forecast)** runs the full ARIMA workflow on order data (ADF tests, AIC search, holdout evaluation) with a Streamlit dashboard. **[Hospital-AI-Agent](https://github.com/abhay-error/Hospital-AI-Agent)** is a multi-agent Streamlit app for hospital search and appointment booking. **[Weather-Predictor](https://github.com/abhay-error/Weather-Predictor)** is linear regression and gradient descent in plain NumPy.
 
