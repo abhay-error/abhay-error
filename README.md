@@ -63,6 +63,8 @@ All of them are indexed in [**publications**](https://github.com/abhay-error/pub
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-6366f1)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
 ![Agents](https://img.shields.io/badge/Multi--agent%20systems-16a34a)
+![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-AI--assisted%20development-D97757)
 
 **Apps, APIs & visualisation**
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
