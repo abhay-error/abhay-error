@@ -1,6 +1,6 @@
 # Abhay Varun S
 
-I'm an AI and ML student (B.E., University of Mysore). I build things I wanted to exist: a video clipper that runs fully offline, a coding tutor that won't hand over answers, and datasets for languages that don't have many. I've published three papers on grading coffee beans with computer vision.
+M.Sc., University of Liverpool. B.E. in AI & ML, University of Mysore. I build things I wanted to exist: a video clipper that runs fully offline, a coding tutor that won't hand over answers, and datasets for languages that don't have many. I've published three papers on grading coffee beans with computer vision.
 
 [LinkedIn](https://www.linkedin.com/in/abhayvaruns/) · [ORCID](https://orcid.org/0009-0003-1299-724X) · [Papers](https://github.com/abhay-error/publications)
 
