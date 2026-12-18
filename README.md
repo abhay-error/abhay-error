@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Abhay Varun S 👋</h1>
 
 <p align="center">
-  <b>M.Sc., University of Liverpool · B.E. in AI &amp; ML, University of Mysore</b><br>
+  <b>M.Sc. in Computer Science and Informatics, University of Liverpool · B.E. in AI &amp; ML, University of Mysore</b><br>
   <b>AI/ML engineer · Published researcher · Building open-source AI tools</b><br>
   Computer vision · Speech &amp; low-resource NLP · RAG &amp; LLM agents
 </p>
